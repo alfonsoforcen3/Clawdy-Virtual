@@ -79,7 +79,7 @@ They bring the same traffic lights to your desk, and Pro Max adds a status displ
 [See both desk companions](https://alfonsoforcen3.github.io/Clawdy-Virtual/#get-clawdy).
 
 - **Clawdy: AED159, including Dubai delivery.**
-- **Clawdy Pro Max: AED229.** Confirm delivery when ordering.
+- **Clawdy Pro Max: AED249, including standard Dubai delivery.**
 - **Virtual Clawdy: free.**
 
 [Order on WhatsApp](https://wa.me/971585855905?text=Hi%20Alfonso%21%20I%E2%80%99d%20like%20to%20buy%20a%20Clawdy%20for%20159%20AED%20including%20Dubai%20delivery.%20Is%20it%20available%3F) · [Watch the product Reel](https://alfonsoforcen3.github.io/Clawdy-Virtual/assets/clawdy-instagram-reel.mp4)
